@@ -1,0 +1,67 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment
+.env
+.env.local
+client/.env
+server/.env
+
+# Build
+.next/
+out/
+build/
+
+# ML / Python specific
+ml-service/venv/
+ml-service/.env
+*.pkl
+*metadata.json
+__pycache__/
+*.pyc
+
+# Local server uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+
+# Coverage
+coverage/
+
+# Vercel
+.vercel
+
+# Render / temp
+tmp/
+temp/
+
+# Mac/Linux
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+
+# Optional
+coverage-final.json
